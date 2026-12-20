@@ -1,6 +1,7 @@
 <div align="center">
 
 # ⚽ KoraVision
+**Nile University Graduation Project (2025–2026) | Final Grade: A**
 
 **Professional-Grade AI Football Analysis Platform**
 
@@ -16,7 +17,7 @@ Bring the power of Premier League technology to local clubs, academies, and priv
 
 ---
 
-## 📋 Table of Contents
+##  Table of Contents
 
 - [Overview](#-overview)
 - [Features](#-features)
@@ -31,42 +32,54 @@ Bring the power of Premier League technology to local clubs, academies, and priv
 - [Contributing](#-contributing)
 - [License](#-license)
 
-## 🎯 Overview
+##  Overview
 
 **KoraVision** is a comprehensive football analysis platform that leverages AI to democratize professional-grade match analysis. Our platform provides tactical insights, referee decision support (VAR), player tracking, and advanced statistics—making them accessible to clubs of all sizes.
 
 ### Why KoraVision?
 
-- **🎯 VAR Technology**: Automated offside and foul detection with frame-level precision
-- **📊 Tactical Analysis**: Heatmaps, pass networks, and formation analysis
-- **🏃 Player Tracking**: Real-time position tracking for all players on the pitch
-- **📈 Advanced Metrics**: xG (Expected Goals), shot analysis, and performance statistics
-- **☁️ Cloud-Powered**: No expensive hardware required—just upload and analyze
-- **🔒 Enterprise-Ready**: Role-based access control, secure storage, and audit logs
+- ** VAR Technology**: Automated offside and foul detection with frame-level precision
+- ** Tactical Analysis**: Heatmaps, pass networks, and formation analysis
+- ** Player Tracking**: Real-time position tracking for all players on the pitch
+- ** Advanced Metrics**: xG (Expected Goals), shot analysis, and performance statistics
+- ** Cloud-Powered**: No expensive hardware required—just upload and analyze
+- ** Enterprise-Ready**: Role-based access control, secure storage, and audit logs
 
-## ✨ Features
+## My Contributions — Ahmed Hassan
+
+**Role:** Database Engineering & AI Backend Integration
+
+- Contributed to relational and NoSQL database schema design using PostgreSQL and MongoDB for match metadata, job tracking, and tactical analysis data.
+- Worked on Redis Streams-based orchestration and synchronization of outputs from multiple AI models.
+- Supported the integration of AI services with a FastAPI backend using REST APIs and JSON/NDJSON data formats.
+- Contributed to real-time delivery of football analysis results through WebSocket communication.
+- Assisted with the testing, deployment, and integration of cloud-hosted AI model endpoints on Modal.
+
+**Technologies:** Python · FastAPI · Redis Streams · PostgreSQL · MongoDB · WebSockets · REST APIs · Modal · JSON/NDJSON
+
+##  Features
 
 ### Core Analysis Modules
 
 | Module | Description | Status |
 |--------|-------------|--------|
-| **VAR System** | Offside detection with attacker/defender positions | ✅ Active |
-| **Foul Detection** | Contact point analysis and severity classification | ✅ Active |
-| **Shot Analysis** | xG calculation, shot target prediction, outcome analysis | ✅ Active |
-| **Player Tracking** | Real-time position tracking for all 22 players + ball | ✅ Active |
-| **Tactical Analysis** | Formation detection, heatmaps, pass networks | ✅ Active |
-| **Match Summary** | Automated game report with key statistics | ✅ Active |
+| **VAR System** | Offside detection with attacker/defender positions |  Active |
+| **Foul Detection** | Contact point analysis and severity classification |  Active |
+| **Shot Analysis** | xG calculation, shot target prediction, outcome analysis |  Active |
+| **Player Tracking** | Real-time position tracking for all 22 players + ball |  Active |
+| **Tactical Analysis** | Formation detection, heatmaps, pass networks |  Active |
+| **Match Summary** | Automated game report with key statistics |  Active |
 
 ### Platform Features
 
-- 📹 **Video Upload**: Support for multiple formats (MP4, AVI, MOV) with cloud storage
-- 🔄 **Real-Time Processing**: Live status updates and progress tracking
-- 📊 **Interactive Dashboard**: Rich visualizations and data exploration
-- 📄 **PDF Reports**: Professional match reports with branding
-- 🔐 **Authentication**: JWT-based auth with role management (Admin, Coach, Analyst)
-- 🌐 **RESTful API**: Comprehensive API for third-party integrations
+-  **Video Upload**: Support for multiple formats (MP4, AVI, MOV) with cloud storage
+-  **Real-Time Processing**: Live status updates and progress tracking
+-  **Interactive Dashboard**: Rich visualizations and data exploration
+-  **PDF Reports**: Professional match reports with branding
+-  **Authentication**: JWT-based auth with role management (Admin, Coach, Analyst)
+-  **RESTful API**: Comprehensive API for third-party integrations
 
-## 🏗 Architecture
+##  Architecture
 
 ```
 ┌─────────────┐      ┌─────────────┐      ┌─────────────┐
@@ -124,7 +137,7 @@ Bring the power of Premier League technology to local clubs, academies, and priv
 
 
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 
@@ -200,7 +213,7 @@ The AI service will be available at `http://localhost:5000`
 
 **Note**: The backend will automatically fall back to simulation mode if the AI service is unavailable.
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 graduation-project/
@@ -248,7 +261,7 @@ graduation-project/
 └── README.md                  # This file
 ```
 
-## ⚙️ Configuration
+##  Configuration
 
 ### Backend Environment Variables
 
@@ -314,7 +327,7 @@ npm run db:migrate
 
 MongoDB will automatically create the database on first connection. No manual setup required.
 
-## 💻 Development
+##  Development
 
 ### Running the Development Environment
 
@@ -351,7 +364,7 @@ cd backend
 npm run lint
 ```
 
-## 🚢 Deployment
+##  Deployment
 
 ### Backend Deployment
 
@@ -380,7 +393,7 @@ npm run build
   - PostgreSQL: Azure Database for PostgreSQL, AWS RDS
   - MongoDB: MongoDB Atlas
 
-## 📚 API Documentation
+##  API Documentation
 
 
 ### Key Endpoints
@@ -395,7 +408,7 @@ npm run build
 - `POST /api/auth/login` - User authentication
 - `POST /api/auth/register` - User registration
 
-## 🤝 Contributing
+##  Contributing
 
 ### Git Workflow
 
@@ -433,7 +446,7 @@ Follow [Conventional Commits](https://www.conventionalcommits.org/):
 - **Backend**: ESLint (Node.js ES6+)
 - **Python**: PEP 8 (Black formatter)
 
-## 📄 License
+##  License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
